@@ -9,6 +9,7 @@ A tiny, dependency-free Python 3 command-line tool for checking JSON files again
 Requires Python 3.10 or newer. No packages or network access are needed.
 
 ```sh
+chmod +x json-shape-check
 ./json-shape-check examples/person.json --schema examples/person.shape.json
 # valid: examples/person.json
 ```

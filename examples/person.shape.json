@@ -1,0 +1,19 @@
+{
+  "type": "object",
+  "required": ["name", "active", "addresses"],
+  "properties": {
+    "name": {"type": "string"},
+    "active": {"type": "boolean"},
+    "addresses": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["city", "postal_code"],
+        "properties": {
+          "city": {"type": "string"},
+          "postal_code": {"type": "string"}
+        }
+      }
+    }
+  }
+}

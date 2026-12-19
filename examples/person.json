@@ -1,0 +1,8 @@
+{
+  "name": "Sam",
+  "active": true,
+  "addresses": [
+    {"city": "Kampala", "postal_code": "10101"},
+    {"city": "Entebbe", "postal_code": "10000"}
+  ]
+}

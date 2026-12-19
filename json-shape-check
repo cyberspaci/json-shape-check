@@ -1,0 +1,6 @@
+#!/usr/bin/env python3
+"""Executable entry point for json-shape-check."""
+from json_shape_check import main
+
+if __name__ == "__main__":
+    raise SystemExit(main())
